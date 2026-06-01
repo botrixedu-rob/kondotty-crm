@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/kondotty-crm/static/js/main.e4d083b6.js",
+    "index.html": "/kondotty-crm/index.html",
+    "main.e4d083b6.js.map": "/kondotty-crm/static/js/main.e4d083b6.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.e4d083b6.js"
+  ]
+}
